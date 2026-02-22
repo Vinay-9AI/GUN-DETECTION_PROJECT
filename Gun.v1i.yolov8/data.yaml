@@ -1,0 +1,16 @@
+path: d:/Hackathon-Gun-Detection/Gun.v1i.yolov8
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['A', 'Gun']
+
+# Dataset information
+roboflow:
+  workspace: guns-srjaf
+  project: gun-vectv
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/guns-srjaf/gun-vectv/dataset/1
